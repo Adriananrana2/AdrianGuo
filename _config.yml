@@ -23,7 +23,7 @@ repository               : "Adriananrana2/AdrianGuo"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "WenhaoGuo.jpg"
+  avatar           : "wenhaoGuo.jpg"
   name             : "Wenhao Guo"
   pronouns         : # example: "she/her"  
   bio              : "Ph.D. student in Computer Science and Engineering at The Ohio State University"
