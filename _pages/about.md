@@ -30,7 +30,7 @@ Current Highlights
 Education
 ======
 
-- Ph.D. in Computer Science and Engineering, The Ohio State University, 2026-current
+- Ph.D. in Computer Science and Engineering, The Ohio State University, 2024-current
 - M.S. in Computer Science and Engineering, The Ohio State University, 2024-2026
 - B.S. (Hons) in Data Science, Hong Kong Baptist University, 2020-2024
 

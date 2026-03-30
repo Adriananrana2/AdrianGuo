@@ -12,10 +12,10 @@ redirect_from:
 Education
 ======
 - **The Ohio State University**, Columbus, OH  
-  Ph.D. in Computer Science and Engineering, 2026-current
+  Ph.D. in Computer Science and Engineering, Aug. 2024-current
 
 - **The Ohio State University**, Columbus, OH  
-  M.S. in Computer Science and Engineering, Aug. 2024-2026  
+  M.S. in Computer Science and Engineering, Aug. 2024-May 2026  
   Coursework: Machine Learning, Neural Networks, Speech and Natural Language Processing, Computer Vision, High Performance Computing, Deep Learning
 
 - **Hong Kong Baptist University**, Hong Kong, China  
