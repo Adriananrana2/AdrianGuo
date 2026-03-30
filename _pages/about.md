@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a Ph.D. student in Computer Science and Engineering at The Ohio State University, working at the intersection of computer vision, multimodal learning, deep learning, and medical image. I am a member of the OSU Imaging Genomics Lab, advised by Golrokh Mirzaei. I collaborate closely with Ping Zhang and his research group, as well as with Pierre Giglio.
+I am a Ph.D. student in Computer Science and Engineering at The Ohio State University, working at the intersection of computer vision, multimodal learning, deep learning, and medical image. I am a member of the OSU Imaging Genomics Lab, advised by Dr. Golrokh Mirzaei. I collaborate closely with Dr. Ping Zhang and his research group, as well as with Dr. Changchang Yin and Dr. Pierre Giglio.
 
 My research focuses on developing robust and interpretable learning frameworks for complex, real-world data. I have worked on longitudinal modeling of glioblastoma using follow-up MRI, multimodal representation learning for EEG-based source separation.
 
