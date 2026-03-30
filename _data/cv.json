@@ -1,0 +1,122 @@
+{
+  "basics": {
+    "name": "Wenhao Guo",
+    "email": "guo.2484@buckeyemail.osu.edu",
+    "phone": "",
+    "website": "",
+    "summary": "Currently employed at The Ohio State University. M.S. student in Computer Science and Engineering at The Ohio State University, working on computer vision, multimodal learning, and medical AI.",
+    "location": {
+      "address": "",
+      "postalCode": "",
+      "city": "Columbus, Ohio",
+      "countryCode": "US",
+      "region": ""
+    },
+    "profiles": []
+  },
+  "work": [],
+  "education": [],
+  "skills": [],
+  "languages": [],
+  "interests": [],
+  "references": [],
+  "publications": [
+    {
+      "name": "Knowledge-enhanced Chain of Thought Named Entity Recognition",
+      "publisher": "The 2023 International Conference on Machine Learning and Automation (CONF-MLA 2023)",
+      "releaseDate": "2023-10-01",
+      "website": "",
+      "summary": "Accepted at the 2023 International Conference on Machine Learning and Automation."
+    },
+    {
+      "name": "A Multivariate Logistic Regression Model with Over Sampling for Bronchopulmonary Dysplasia Associated with Pulmonary Hypertension in Very Preterm Infants",
+      "publisher": "The First IEEE International Conference on Medical Artificial Intelligence (IEEE MedAI 2023)",
+      "releaseDate": "2023-11-18",
+      "website": "",
+      "summary": "A multi-center retrospective study presented at IEEE MedAI 2023."
+    },
+    {
+      "name": "A Comprehensive Study on Machine Learning Models Combining with Oversampling for Bronchopulmonary Dysplasia-Associated Pulmonary Hypertension in Very Preterm Infants",
+      "publisher": "Respiratory Research",
+      "releaseDate": "2024-01-01",
+      "website": "",
+      "summary": "A journal study on machine learning and oversampling for clinical prediction."
+    },
+    {
+      "name": "Trading Under Uncertainty: A Distribution-Based Strategy for Futures Markets Using FutureQuant Transformer",
+      "publisher": "arXiv Preprint",
+      "releaseDate": "2025-01-01",
+      "website": "",
+      "summary": "A preprint on futures-market prediction and strategy design under uncertainty."
+    },
+    {
+      "name": "Co-Learning: Code Learning for Multi-Agent Reinforcement Collaborative Framework with Conversational Natural Language Interfaces",
+      "publisher": "Frontiers in Artificial Intelligence",
+      "releaseDate": "2025-05-14",
+      "website": "",
+      "summary": "A multi-agent reinforcement learning framework for collaborative code correction."
+    },
+    {
+      "name": "Timepoint-Specific Benchmarking of Deep Learning Models for Glioblastoma Follow-Up MRI",
+      "publisher": "MDPI",
+      "releaseDate": "2026-01-01",
+      "website": "",
+      "summary": "Benchmarking deep learning models for glioblastoma follow-up MRI analysis."
+    }
+  ],
+  "presentations": [
+    {
+      "name": "Predict Model for BPD-PH Disease",
+      "event": "BNBU Poster Exhibition of Science and Technology",
+      "date": "2023-11-01",
+      "location": "Zhuhai, China",
+      "description": ""
+    },
+    {
+      "name": "Deep Learning Model for Futures Product Price Prediction and Automatic Trading System",
+      "event": "BNBU Final Year Project Poster Exhibition",
+      "date": "2024-03-01",
+      "location": "Zhuhai, China",
+      "description": ""
+    },
+    {
+      "name": "Reinforcement Learning Application in Code Learning",
+      "event": "BNBU Computer Science Seminar",
+      "date": "2024-05-01",
+      "location": "Zhuhai, China",
+      "description": ""
+    }
+  ],
+  "teaching": [
+    {
+      "course": "Teaching experience 1",
+      "institution": "University 1, Department",
+      "date": "2014-01-01",
+      "role": "Undergraduate course",
+      "description": ""
+    },
+    {
+      "course": "Teaching experience 2",
+      "institution": "University 1, Department",
+      "date": "2015-01-01",
+      "role": "Workshop",
+      "description": ""
+    }
+  ],
+  "portfolio": [
+    {
+      "name": "EEG-based Music Source Extraction",
+      "category": "portfolio",
+      "date": "",
+      "url": "",
+      "description": "A multimodal system that uses EEG signals to guide instrument-specific source extraction in mixed audio."
+    },
+    {
+      "name": "Glioblastoma MRI Progression Prediction",
+      "category": "portfolio",
+      "date": "",
+      "url": "",
+      "description": "Deep learning for pseudoprogression, stable disease, and progression prediction from follow-up MRI."
+    }
+  ]
+}
