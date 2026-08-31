@@ -13,10 +13,10 @@ title                    : "Wenhao Guo"
 title_separator          : "-"
 name                     : &name "Wenhao Guo"
 description              : &description "Wenhao Guo's academic website in computer vision, multimodal learning, and deep learning."   # Update this with a general description of your site, this is the default if not overridden by a page
-url                      : "https://adriananrana2.github.io" # Set this to your final GitHub Pages URL before publishing.
+url                      : "https://adrianguo2484.github.io" # Set this to your final GitHub Pages URL before publishing.
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "/AdrianGuo" # the subpath of your site, e.g. "/blog"
-repository               : "Adriananrana2/AdrianGuo"
+repository               : "AdrianGuo2484/AdrianGuo"
 
 # Site Author - The following control what appear as part of the author content on the side bar.
 #               If a field is blank the icon and link will not appear, otherwise it will be shown.
